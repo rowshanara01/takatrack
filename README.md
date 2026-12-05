@@ -5,7 +5,7 @@
 ![Python](https://img.shields.io/badge/Python-100%25-3776AB?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-## Table of Contents
+#### Table of Contents
 
 - [About](#about)
 - [Features](#features)
