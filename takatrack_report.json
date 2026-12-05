@@ -1,0 +1,135 @@
+{
+  "transactions": 360,
+  "months": 6,
+  "avg_income_per_month": 57333,
+  "avg_spend_per_month": 68413,
+  "avg_spend_excl_flagged": 46581,
+  "savings_rate_pct": -19.3,
+  "spend_by_category": {
+    "Shopping": 122070,
+    "Cash": 67000,
+    "Groceries": 65810,
+    "Food": 38860,
+    "Health": 24765,
+    "Bills": 23640,
+    "Education": 19125,
+    "Transfer": 19000,
+    "Transport": 14210,
+    "Entertainment": 12599,
+    "Mobile": 3400
+  },
+  "anomalies": [
+    {
+      "date": "03 Oct 2026 02:40",
+      "to": "Star Tech Computers",
+      "amount": 45000.0,
+      "reason": "সাধারণের চেয়ে 19 গুণ বেশি, মধ্যরাতে"
+    },
+    {
+      "date": "14 Aug 2026 03:12",
+      "to": "Daraz",
+      "amount": 28000.0,
+      "reason": "সাধারণের চেয়ে 12 গুণ বেশি, মধ্যরাতে"
+    },
+    {
+      "date": "18 Nov 2026 20:30",
+      "to": "Foodpanda",
+      "amount": 1250.0,
+      "reason": "একই জায়গায় কয়েক মিনিটের মধ্যে আবার (দুইবার কাটা?)"
+    },
+    {
+      "date": "21 Jul 2026 23:50",
+      "to": "01735813985",
+      "amount": 30000.0,
+      "reason": "সাধারণের চেয়ে 10 গুণ বেশি"
+    },
+    {
+      "date": "26 Jul 2026 04:28",
+      "to": "Rahim Grocery",
+      "amount": 1265.0,
+      "reason": "মধ্যরাতে"
+    },
+    {
+      "date": "12 Sep 2026 14:05",
+      "to": "Pathao Ride",
+      "amount": 480.0,
+      "reason": "একই জায়গায় কয়েক মিনিটের মধ্যে আবার (দুইবার কাটা?)"
+    },
+    {
+      "date": "09 Nov 2026 23:55",
+      "to": "01362395965",
+      "amount": 25000.0,
+      "reason": "সাধারণের চেয়ে 8 গুণ বেশি"
+    }
+  ],
+  "recurring": [
+    {
+      "name": "DESCO Electricity",
+      "monthly": 1798.0,
+      "times": 6,
+      "yearly": 21574.0
+    },
+    {
+      "name": "FitZone Gym",
+      "monthly": 1500.0,
+      "times": 6,
+      "yearly": 18000.0
+    },
+    {
+      "name": "Link3 Internet",
+      "monthly": 1200.0,
+      "times": 6,
+      "yearly": 14400.0
+    },
+    {
+      "name": "Titas Gas",
+      "monthly": 942.0,
+      "times": 6,
+      "yearly": 11306.0
+    },
+    {
+      "name": "Netflix",
+      "monthly": 800.0,
+      "times": 6,
+      "yearly": 9600.0
+    },
+    {
+      "name": "Spotify",
+      "monthly": 299.0,
+      "times": 6,
+      "yearly": 3588.0
+    }
+  ],
+  "forecast_next_month": {
+    "Bills": 4041.0,
+    "Cash": 3500.0,
+    "Education": 2427.0,
+    "Entertainment": 2076.0,
+    "Food": 6465.0,
+    "Groceries": 10487.0,
+    "Health": 3517.0,
+    "Mobile": 717.0,
+    "Shopping": 7400.0,
+    "Transfer": 2500.0,
+    "Transport": 2532.0
+  },
+  "forecast_total": 45662,
+  "forecast_method": "avg last 3",
+  "backtest_mae": {
+    "last month": 2130,
+    "avg last 3": 1586,
+    "linear trend": 2233
+  },
+  "budget_alerts": [
+    {
+      "category": "Groceries",
+      "forecast": 10487.0,
+      "budget": 9000
+    },
+    {
+      "category": "Shopping",
+      "forecast": 7400.0,
+      "budget": 6000
+    }
+  ]
+}
