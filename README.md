@@ -35,7 +35,7 @@
 - **Reports:** summary metrics in `takatrack_report.json` and a chart in `takatrack_report.png`
 - **App interface:** run `app.py` to use TakaTrack interactively
 
-## How It Works
+#### How It Works
 
 1. **Generate or collect data** with `generate_data.py` (synthetic SMS) or your own messages.
 2. **Parse each SMS** with `sms_parser.py` to get structured fields.
