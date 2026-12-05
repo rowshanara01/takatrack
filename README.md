@@ -63,7 +63,7 @@ takatrack/
 └── README.md
 ```
 
-## Tech Stack
+#### Tech Stack
 
 | Purpose            | Technology                                  |
 |--------------------|---------------------------------------------|
