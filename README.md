@@ -75,7 +75,7 @@ takatrack/
 
 > Check `requirements.txt` and update this table to match your real dependencies.
 
-## Getting Started
+#### Getting Started
 
 ### Prerequisites
 
