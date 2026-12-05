@@ -1,4 +1,4 @@
-# TakaTrack
+#### TakaTrack
 
 > Turn mobile-money and bank SMS messages into an automatic, categorized expense tracker.
 
