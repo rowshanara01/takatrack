@@ -158,7 +158,7 @@ Add the chart to this README after training:
 ![TakaTrack report](takatrack_report.png)
 ```
 
-## Data and Privacy
+#### Data and Privacy
 
 SMS messages contain sensitive financial information. Please:
 
