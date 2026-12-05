@@ -26,7 +26,7 @@
 
 **TakaTrack** reads transaction SMS messages (for example from mobile financial services and banks), extracts the amount, type and merchant, and uses a machine learning model to automatically assign each transaction to a spending category. It then produces a summary report so you can see where your money (taka) goes.
 
-## Features
+#### Features
 
 - **SMS parsing:** extracts amount, transaction type (sent, received, payment, cash out, etc.), counterparty and date from raw SMS text
 - **Automatic categorization:** an ML model labels each transaction (food, transport, bills, shopping, etc.)
