@@ -46,7 +46,7 @@
 
 > Adjust these steps to match exactly what your code does.
 
-## Project Structure
+#### Project Structure
 
 ```
 takatrack/
