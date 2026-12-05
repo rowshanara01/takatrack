@@ -110,7 +110,7 @@ takatrack/
    pip install -r requirements.txt
    ```
 
-## Usage
+#### Usage
 
 Generate sample data:
 
