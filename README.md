@@ -167,7 +167,7 @@ SMS messages contain sensitive financial information. Please:
 - Keep any real data in the `data/` folder and add it to `.gitignore`
 - Process messages locally and do not send them to third parties
 
-## Troubleshooting
+#### Troubleshooting
 
 | Problem                          | Fix                                                                 |
 |----------------------------------|---------------------------------------------------------------------|
