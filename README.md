@@ -130,7 +130,7 @@ Run the app:
 # If the app uses Streamlit
 streamlit run app.py
 
-# If the app uses Flask
+#### If the app uses Flask
 python app.py
 ```
 
