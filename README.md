@@ -177,7 +177,7 @@ SMS messages contain sensitive financial information. Please:
 | SMS not parsed correctly         | Add a new pattern for that SMS format in `sms_parser.py`            |
 | Wrong category predicted         | Add more labeled examples to `labeled.csv` and retrain              |
 
-## Roadmap
+#### Roadmap
 
 - [ ] Support more banks and mobile financial services
 - [ ] Bangla SMS support
