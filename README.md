@@ -186,7 +186,7 @@ SMS messages contain sensitive financial information. Please:
 - [ ] Add automated tests
 - [ ] Add a Dockerfile and CI with GitHub Actions
 
-## Contributing
+#### Contributing
 
 Contributions are welcome.
 
